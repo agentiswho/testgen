@@ -1,0 +1,2 @@
+# Keep gofmt checks consistent on all platforms, including Windows.
+*.go text eol=lf
