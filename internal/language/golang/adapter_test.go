@@ -1,7 +1,7 @@
 package golang
 
 import (
-	"github.com/mirzawho/testgen/internal/language"
+	"github.com/agentiswho/testgen/internal/language"
 	"go/parser"
 	"go/token"
 	"os"

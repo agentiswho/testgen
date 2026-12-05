@@ -1,3 +1,3 @@
-module github.com/mirzawho/testgen
+module github.com/agentiswho/testgen
 
 go 1.27

@@ -1,9 +1,9 @@
 package core_test
 
 import (
-	"github.com/mirzawho/testgen/internal/core"
-	"github.com/mirzawho/testgen/internal/language"
-	"github.com/mirzawho/testgen/internal/language/golang"
+	"github.com/agentiswho/testgen/internal/core"
+	"github.com/agentiswho/testgen/internal/language"
+	"github.com/agentiswho/testgen/internal/language/golang"
 	"os"
 	"path/filepath"
 	"strings"

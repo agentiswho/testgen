@@ -27,9 +27,9 @@ If installation is prohibited, the skill directory is read-only, or the environm
 
 ### Official release source
 
-- GitHub repository: `mirzawho/testgen`.
-- Releases: `https://github.com/mirzawho/testgen/releases`
-- Release metadata: `https://api.github.com/repos/mirzawho/testgen/releases/latest`
+- GitHub repository: `agentiswho/testgen`.
+- Releases: `https://github.com/agentiswho/testgen/releases`
+- Release metadata: `https://api.github.com/repos/agentiswho/testgen/releases/latest`
 
 Use this repository only; do not search for a similarly named executable or download from unofficial mirrors.
 
@@ -65,8 +65,8 @@ If the OS or architecture is unsupported, stop and report it. Do not download an
 The expected release URLs are:
 
 ```text
-https://github.com/mirzawho/testgen/releases/download/<tag>/<asset>
-https://github.com/mirzawho/testgen/releases/download/<tag>/checksums.txt
+https://github.com/agentiswho/testgen/releases/download/<tag>/<asset>
+https://github.com/agentiswho/testgen/releases/download/<tag>/checksums.txt
 ```
 
 Encode the tag as a URL path segment or use the validated asset URL from the selected release metadata, particularly when a tag contains `+`. Use the environment's available HTTP and SHA-256 utilities, such as `curl` and `sha256sum` (Linux), `curl` and `shasum -a 256` (macOS), or `Invoke-WebRequest` and `Get-FileHash -Algorithm SHA256` (Windows PowerShell). GitHub CLI may be used if already available. Do not install additional utilities solely to bootstrap TestGen without authorization.

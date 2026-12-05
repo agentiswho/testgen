@@ -3,10 +3,10 @@ package cli
 
 import (
 	"fmt"
-	"github.com/mirzawho/testgen/internal/core"
-	"github.com/mirzawho/testgen/internal/language"
-	"github.com/mirzawho/testgen/internal/language/golang"
-	"github.com/mirzawho/testgen/internal/version"
+	"github.com/agentiswho/testgen/internal/core"
+	"github.com/agentiswho/testgen/internal/language"
+	"github.com/agentiswho/testgen/internal/language/golang"
+	"github.com/agentiswho/testgen/internal/version"
 	"io"
 	"strings"
 )

@@ -2,7 +2,7 @@
 
 **Define the behavior. Scaffold the test. Implement with confidence.**
 
-[![CI](https://github.com/mirzawho/testgen/actions/workflows/ci.yml/badge.svg)](https://github.com/mirzawho/testgen/actions/workflows/ci.yml)
+[![CI](https://github.com/agentiswho/testgen/actions/workflows/ci.yml/badge.svg)](https://github.com/agentiswho/testgen/actions/workflows/ci.yml)
 
 TestGen turns human-written scenarios into deterministic, native, deliberately failing test scaffolds. Writing these by hand can interrupt test-first work; TestGen separates defining a scenario, creating its scaffold, implementing assertions, and implementing production behavior. It does not inspect existing implementations, generate assertions, or require production functions to exist. There is no AI, network service, or runtime dependency.
 
@@ -16,9 +16,9 @@ go build -o dist/testgen ./cmd/testgen
 go install ./cmd/testgen
 ```
 
-Install from the published Go module with `go install github.com/mirzawho/testgen/cmd/testgen@latest` once a version is available. No release is assumed to exist.
+Install from the published Go module with `go install github.com/agentiswho/testgen/cmd/testgen@latest` once a version is available. No release is assumed to exist.
 
-When releases are published, download the matching standalone asset and `checksums.txt` from [GitHub Releases](https://github.com/mirzawho/testgen/releases):
+When releases are published, download the matching standalone asset and `checksums.txt` from [GitHub Releases](https://github.com/agentiswho/testgen/releases):
 
 | Platform | Asset |
 |---|---|
@@ -99,12 +99,12 @@ mkdir -p .agents/skills/testgen
 skill_tmp=$(mktemp .agents/skills/testgen/.SKILL.XXXXXX)
 trap 'rm -f "$skill_tmp"' EXIT
 curl --fail --location --proto '=https' --proto-redir '=https' \
-  https://raw.githubusercontent.com/mirzawho/testgen/main/docs/SKILL.md \
+  https://raw.githubusercontent.com/agentiswho/testgen/main/docs/SKILL.md \
   -o "$skill_tmp" && mv "$skill_tmp" .agents/skills/testgen/SKILL.md
 )
 ```
 
-The `main` URL works after the file is pushed to that branch. Other agents may use a different project-specific skills directory; place the file in that agent's supported location. Review downloaded instructions before enabling them. Once a release containing the skill is published, `SKILL.md` is also available as a [release asset](https://github.com/mirzawho/testgen/releases), with an entry in `checksums.txt`. For reproducible updates, choose a trusted release or commit instead of tracking `main`.
+The `main` URL works after the file is pushed to that branch. Other agents may use a different project-specific skills directory; place the file in that agent's supported location. Review downloaded instructions before enabling them. Once a release containing the skill is published, `SKILL.md` is also available as a [release asset](https://github.com/agentiswho/testgen/releases), with an entry in `checksums.txt`. For reproducible updates, choose a trusted release or commit instead of tracking `main`.
 
 When invoked and no suitable executable is available, the skill directs the agent to download the matching standalone binary and checksum manifest from the same official GitHub release, verify the binary, and install it beside `SKILL.md`. This needs network access and a writable skill directory, but no global installation or Go toolchain. Existing suitable installations are not automatically upgraded. A Go toolchain is needed to run Go tests, not to run the downloaded TestGen binary.
 

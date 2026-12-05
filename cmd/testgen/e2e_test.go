@@ -78,7 +78,7 @@ func TestReleaseVersionMetadata(t *testing.T) {
 	if runtime.GOOS == "windows" {
 		exe += ".exe"
 	}
-	build := exec.Command("go", "build", "-ldflags", "-X github.com/mirzawho/testgen/internal/version.Version=v1.2.3", "-o", exe, ".")
+	build := exec.Command("go", "build", "-ldflags", "-X github.com/agentiswho/testgen/internal/version.Version=v1.2.3", "-o", exe, ".")
 	if b, err := build.CombinedOutput(); err != nil {
 		t.Fatalf("build: %s: %v", b, err)
 	}

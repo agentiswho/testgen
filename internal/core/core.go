@@ -3,8 +3,8 @@ package core
 
 import (
 	"fmt"
-	"github.com/mirzawho/testgen/internal/filesystem"
-	"github.com/mirzawho/testgen/internal/language"
+	"github.com/agentiswho/testgen/internal/filesystem"
+	"github.com/agentiswho/testgen/internal/language"
 	"strings"
 )
 

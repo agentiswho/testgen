@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/mirzawho/testgen/internal/cli"
+	"github.com/agentiswho/testgen/internal/cli"
 	"os"
 )
 
