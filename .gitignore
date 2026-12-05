@@ -1,0 +1,6 @@
+/dist/
+/coverage.out
+/testgen
+/testgen.exe
+
+.DS_Store
